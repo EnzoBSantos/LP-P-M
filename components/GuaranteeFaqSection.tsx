@@ -1,6 +1,7 @@
-
 import React, { useState } from 'react';
 import AccordionItem from './AccordionItem';
+
+const guaranteeSealBase64 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=";
 
 const GuaranteeFaqSection: React.FC = () => {
   return (
@@ -13,7 +14,7 @@ const GuaranteeFaqSection: React.FC = () => {
           </h2>
           <div className="w-24 h-1 bg-red-600 mx-auto mt-4 mb-6"></div>
           <div className="flex justify-center items-center gap-4 max-w-lg mx-auto bg-black p-6 border border-gray-700">
-            <img src="https://picsum.photos/seed/guarantee/100" alt="Selo de garantia de 7 dias" className="w-24 h-24" />
+            <img src={guaranteeSealBase64} alt="Selo de garantia de 7 dias" className="w-24 h-24" />
             <div>
               <h3 className="font-bold text-xl text-white">Garantia Incondicional de 7 Dias</h3>
               <p className="text-gray-400 mt-2">

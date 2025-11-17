@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const CheckmarkIcon = () => (
@@ -6,6 +5,9 @@ const CheckmarkIcon = () => (
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
     </svg>
 );
+
+const productMockupBase64 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=";
+
 
 const MethodSection: React.FC = () => {
   return (
@@ -21,7 +23,7 @@ const MethodSection: React.FC = () => {
         </div>
 
         <div className="my-12 md:my-16 flex justify-center">
-            <img src="https://picsum.photos/seed/mockup/800/450" alt="Mockup do produto Reboot 28 Dias" className="rounded-lg shadow-2xl border-2 border-red-700/50" />
+            <img src={productMockupBase64} alt="Mockup do produto Reboot 28 Dias" className="rounded-lg shadow-2xl border-2 border-red-700/50" />
         </div>
 
         <div className="text-center max-w-4xl mx-auto">

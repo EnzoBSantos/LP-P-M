@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const TestimonialCard: React.FC<{ name: string; age: number; text: string; imgSrc: string }> = ({ name, age, text, imgSrc }) => (
@@ -12,6 +11,10 @@ const TestimonialCard: React.FC<{ name: string; age: number; text: string; imgSr
     </div>
   </div>
 );
+
+const testimonialGoncalo = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=";
+const testimonialRaul = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=";
+const testimonialMarcos = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=";
 
 const TestimonialsSection: React.FC = () => {
   return (
@@ -28,19 +31,19 @@ const TestimonialsSection: React.FC = () => {
             name="Gonçalo"
             age={32}
             text="Tô a dias sem. Mais energia, mais foco."
-            imgSrc="https://picsum.photos/seed/goncalo/100"
+            imgSrc={testimonialGoncalo}
           />
           <TestimonialCard 
             name="Raul"
             age={37}
             text="Isso é uma amarga verdade. Só quem está dentro sabe como é."
-            imgSrc="https://picsum.photos/seed/raul/100"
+            imgSrc={testimonialRaul}
           />
           <TestimonialCard 
             name="Marcos"
             age={29}
             text="Recuperei a conexão com minha esposa. Parecia impossível, mas o método funciona."
-            imgSrc="https://picsum.photos/seed/marcos/100"
+            imgSrc={testimonialMarcos}
           />
         </div>
       </div>
